@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sklep Świąteczny - Prezenty na każdą okazję</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🎄 Sklep Świąteczny</h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Strona Główna</a></li>
+                        <li class="nav-dropdown">
+                            <a href="#personalized" class="nav-link">Prezenty Personalizowane</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-link">CEWE fotoksiążka</a></li>
+                                <li><a href="#" class="dropdown-link">Fotoobraz na piance</a></li>
+                                <li><a href="#" class="dropdown-link">Maskotka ze zdjęciem</a></li>
+                                <li><a href="#" class="dropdown-link">Kubki i magnesy</a></li>
+                                <li><a href="#" class="dropdown-link">Personalizowana biżuteria</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-dropdown">
+                            <a href="#gift-sets" class="nav-link">Zestawy Prezentowe</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-link">Kosze z herbatą i miodem</a></li>
+                                <li><a href="#" class="dropdown-link">Zestawy eko</a></li>
+                                <li><a href="#" class="dropdown-link">Luksusowe zestawy</a></li>
+                                <li><a href="#" class="dropdown-link">Produkty lokalne</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#electronics" class="nav-link">Elektronika</a></li>
+                        <li><a href="#cosmetics" class="nav-link">Kosmetyki</a></li>
+                        <li><a href="#kids" class="nav-link">Dla Dzieci</a></li>
+                        <li><a href="#gift-cards" class="nav-link">Karty Podarunkowe</a></li>
+                        <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Cart and Mobile Menu -->
+                <div class="header-actions">
+                    <button class="cart-btn">
+                        🛒 <span class="cart-count">0</span>
+                    </button>
+                    <button class="mobile-menu-btn">☰</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile hidden">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link">Strona Główna</a></li>
+                <li><a href="#personalized" class="mobile-nav-link">Prezenty Personalizowane</a></li>
+                <li><a href="#gift-sets" class="mobile-nav-link">Zestawy Prezentowe</a></li>
+                <li><a href="#electronics" class="mobile-nav-link">Elektronika</a></li>
+                <li><a href="#cosmetics" class="mobile-nav-link">Kosmetyki</a></li>
+                <li><a href="#kids" class="mobile-nav-link">Dla Dzieci</a></li>
+                <li><a href="#gift-cards" class="mobile-nav-link">Karty Podarunkowe</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Magiczne Świąteczne Prezenty</h2>
+                <p>Znajdź idealny prezent dla swoich bliskich. Personalizowane upominki, zestawy prezentowe i wiele więcej!</p>
+                <button class="btn btn--primary btn--lg">Zobacz Ofertę</button>
+            </div>
+            <div class="christmas-timer">
+                <h3>Do Świąt zostało:</h3>
+                <div class="timer-display">
+                    <div class="timer-unit">
+                        <span class="timer-number" id="days">0</span>
+                        <span class="timer-label">dni</span>
+                    </div>
+                    <div class="timer-unit">
+                        <span class="timer-number" id="hours">0</span>
+                        <span class="timer-label">godzin</span>
+                    </div>
+                    <div class="timer-unit">
+                        <span class="timer-number" id="minutes">0</span>
+                        <span class="timer-label">minut</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <main class="main">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">Wszystkie</button>
+                <button class="filter-btn" data-category="personalized">Personalizowane</button>
+                <button class="filter-btn" data-category="gift-sets">Zestawy Prezentowe</button>
+                <button class="filter-btn" data-category="electronics">Elektronika</button>
+                <button class="filter-btn" data-category="cosmetics">Kosmetyki</button>
+                <button class="filter-btn" data-category="kids">Dla Dzieci</button>
+            </div>
+
+            <!-- Featured Products -->
+            <section class="featured-section">
+                <h2>Polecane Prezenty</h2>
+                <div class="products-grid" id="products-grid">
+                    
+                    <!-- Personalized Products -->
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/f88c171cb5c2e63dea807e0217eb05d7ec12c362.png" alt="Kosz prezentowy z herbatą">
+                        </div>
+                        <div class="product-info">
+                            <h3>Kosz Prezentowy Premium</h3>
+                            <p>Piękny wiklinowy kosz z herbatą, miodem i słodyczami</p>
+                            <div class="product-price">149.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Kosz Prezentowy Premium" data-price="149.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/35f9db929d0366996b27749778812b8ce4bab312.png" alt="Personalizowana bransoletka">
+                        </div>
+                        <div class="product-info">
+                            <h3>Bransoletka z Imionami</h3>
+                            <p>Elegancka bransoletka z perełkami i grawerowanymi imionami</p>
+                            <div class="product-price">89.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Bransoletka z Imionami" data-price="89.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/a16457374694d72c6bfa07d39938cce02238d33e.png" alt="Maskotka renifer ze zdjęciem">
+                        </div>
+                        <div class="product-info">
+                            <h3>Renifer ze Zdjęciem</h3>
+                            <p>Świąteczna maskotka renifer z personalizowanym zdjęciem</p>
+                            <div class="product-price">79.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Renifer ze Zdjęciem" data-price="79.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143936/pplx_project_search_images/b6537973b44a0bda5278a471e20338360bf0f973.png" alt="Fotoobraz na piance">
+                        </div>
+                        <div class="product-info">
+                            <h3>Fotoobraz na Piance</h3>
+                            <p>Piękny fotoobraz na piance z Twoim zdjęciem</p>
+                            <div class="product-price">59.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Fotoobraz na Piance" data-price="59.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143936/pplx_project_search_images/9baed758a3d95df6636c81ed82ae4c523b2d8358.png" alt="Miś ze zdjęciem">
+                        </div>
+                        <div class="product-info">
+                            <h3>Miś ze Zdjęciem</h3>
+                            <p>Pluszowa maskotka ze zdjęciem na koszulce</p>
+                            <div class="product-price">69.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Miś ze Zdjęciem" data-price="69.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="gift-sets">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/3642fba46611e51336bdf6bd7f6eb1dd30d03914.png" alt="Świąteczny kosz z miodem">
+                        </div>
+                        <div class="product-info">
+                            <h3>Świąteczny Zestaw z Miodem</h3>
+                            <p>Kosz z miodem, kawą, syropem korzennym i czekoladą</p>
+                            <div class="product-price">129.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Świąteczny Zestaw z Miodem" data-price="129.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="personalized">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/d483d1aade38b0c6a8f8ede77e504b0e98c19f43.png" alt="Biżuteria świąteczna">
+                        </div>
+                        <div class="product-info">
+                            <h3>Świąteczna Bransoletka</h3>
+                            <p>Delikatna bransoletka w świątecznym pudełku</p>
+                            <div class="product-price">49.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Świąteczna Bransoletka" data-price="49.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="gift-sets">
+                        <div class="product-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759143965/pplx_project_search_images/aaaf5c938a7c270d563e5444a58d8a14873910db.png" alt="Biały kosz prezentowy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Elegancki Kosz Prezentowy</h3>
+                            <p>Biały wiklinowy kosz z herbatą, kawą i słodyczami</p>
+                            <div class="product-price">99.99 zł</div>
+                            <button class="btn btn--primary add-to-cart" data-product="Elegancki Kosz Prezentowy" data-price="99.99">Dodaj do koszyka</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal hidden" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Twój Koszyk</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <strong>Razem: <span id="cart-total">0.00 zł</span></strong>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="clear-cart">Wyczyść koszyk</button>
+                <button class="btn btn--primary" id="checkout">Przejdź do płatności</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>📧 sklep@swiateczny.pl</p>
+                    <p>📞 +48 123 456 789</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Informacje</h4>
+                    <ul>
+                        <li><a href="#">Regulamin</a></li>
+                        <li><a href="#">Polityka prywatności</a></li>
+                        <li><a href="#">Dostawa i płatność</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Obsługa klienta</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Zwroty</a></li>
+                        <li><a href="#">Reklamacje</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sklep Świąteczny. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
